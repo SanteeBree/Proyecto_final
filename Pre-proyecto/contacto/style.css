@@ -1,0 +1,195 @@
+/*RESET GENERAL*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif
+}
+
+/*HEADER Y NAVEGACION*/
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px;
+    background-color: rgb(6, 16, 122);
+    z-index: 999;
+    position: sticky;
+    top: 0;
+    left: 0;
+}
+
+/*Lista de navegacion horizontal*/
+.navhor{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px; 
+    gap: 40px;
+}
+.navhor li{
+    list-style: none;
+}
+.navhor a{
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 700;
+    color: whitesmoke;
+}
+
+/*MAIN
+
+Formulario*/
+main{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    background-color: white;
+}
+.formulario{
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    flex-direction: column;
+    width: 50%;
+    padding: 20px;
+    margin: 30px;
+    border: 2px solid #080445;
+    border-radius: 20px;
+    background-color: aliceblue;
+} 
+.formulario h1{
+    padding: 10px 0;
+}
+.formulario h4{
+    padding-top: 5px;
+}
+.formulario .datos{
+    display: flex;
+    flex-direction: row;
+    padding-bottom: 10px;
+    gap: 5px;
+}
+.formulario .datos input{
+    padding: 10px;
+    height: 30px;
+    width: 280px;
+    border: 1px solid #080445;
+    border-radius: 10px;
+}
+.formulario .msj{
+    padding-bottom: 10px;
+}
+.formulario .msj textarea{
+    padding: 10px;
+    height: 200px;
+    width: 100%;
+    border: 1px solid #080445;
+    border-radius: 10px;
+   
+}
+.formulario button{
+    background-color: #080445;
+    color: aliceblue;
+    border-radius: 5px;
+    font-size: 25px;
+    display: flex;
+    justify-content: flex-start;
+    cursor: pointer;
+} 
+
+/*Responsive del formulario*/
+@media (max-width: 1200px) {
+    .formulario{ width: 60%;}
+    .formulario .datos input{ width: 250px;}
+}
+
+@media (max-width: 992px) {
+    .formulario .datos input{ width: 200px;}
+}
+
+@media (max-width: 768px) {
+    .formulario .datos{ flex-direction: column;}
+    .formulario h1{ font-size: 30px;}
+    .formulario button{ font-size: 20px;}
+}
+@media (max-width: 576px) {
+    .formulario{ width: 70%;}
+    .formulario h1{ font-size: 25px;}
+    .formulario h4{ font-size: 15px;}
+    .formulario .datos{ flex-direction: column;}
+}
+
+
+/*Mapa de ubicacion*/
+.mapa{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    width: 90%;
+    margin: 25px;
+    padding: 15px;
+    border: 2px solid #080445;
+    border-radius: 20px;
+    background-color:aliceblue;
+}
+.mapa h1{
+    padding: 15px;
+}
+.mapa iframe{
+    width: 100%;
+}
+
+/*FOOTER*/
+footer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    background-color: rgb(6, 16, 122);
+}
+footer .info{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 20px;
+}
+footer .info h4{
+    font-size: 20px;
+    padding-bottom: 15px;
+    color: aliceblue;
+}
+footer .info a{
+    font-size: 15px;
+    text-decoration: none;
+    color: aliceblue;
+    margin-bottom: 6px;
+}
+footer .info p{
+    font-size: 15px;
+    padding: 5px;
+    color: aliceblue;
+}
+.info .redes a{
+    color: aliceblue;
+    font-size: 35px;
+}
+/*Responsive del footer*/
+@media (max-width: 1200px) {
+    footer { padding: 40px 60px; }
+    footer .info { padding-right: 20px; }
+}
+
+@media (max-width: 992px) {
+    footer { padding: 40px 20px; }
+    footer .info { width: 45%; margin-bottom: 25px; }
+}
+
+@media (max-width: 768px) {
+    footer .info { width: 48%; }
+}
+
+@media (max-width: 576px) {
+    footer { flex-direction: column; }
+    footer .info { width: 100%; margin-bottom: 30px; }
+}

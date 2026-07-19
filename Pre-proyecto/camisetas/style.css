@@ -1,0 +1,181 @@
+/*RESET GENERAL*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif
+}
+
+/*HEADER Y NAVEGACION*/
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px;
+    background-color: rgb(6, 16, 122);
+    z-index: 999;
+    position: sticky;
+    top: 0;
+    left: 0;
+}
+
+/*Lista de navegacion horizontal*/
+.navhor{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px; 
+    gap: 40px;
+}
+.navhor li{
+    list-style: none;
+}
+.navhor a{
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: 700;
+    color: whitesmoke;
+}
+
+/*MAIN*/
+main{
+    background-color: white;
+}
+
+/*Carta de productos*/
+.seccionproductos{
+    text-align: center;
+    padding: 20px;
+}
+.seccionproductos .productocontainer{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 20px;
+    flex-wrap: wrap;
+}
+.seccionproductos .productocontainer .producto{
+    width: 23%;
+    min-width: 250px;
+    margin: 15px 0;
+    padding: 10px 12px;
+    border-radius: 20px;
+    border: 2px solid rgb(14, 91, 184);
+    transition: 0.8s ease;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+}
+.seccionproductos .productocontainer .producto img{
+    width: 100%;
+    border-radius: 20px;
+    height: 250px;
+    object-fit: contain;
+    display: block;
+}
+.seccionproductos .productocontainer .producto .descripcion{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: rgb(133, 197, 244);
+    padding: 5px;
+    border-radius: 20px;
+    border: 2px solid #080445;
+    cursor: pointer;
+}
+.seccionproductos .productocontainer .producto .descripcion h3{
+    color: black;
+    font-size: auto;
+}
+.seccionproductos .productocontainer .producto .descripcion h4{
+    color: blue;
+    padding-top: 5px;
+}
+.seccionproductos .productocontainer .producto .descripcion .carrito{
+    color: blue;
+    background-color: white;
+    border-radius: 10px;
+    padding: 5px 0;
+    margin: 5px;
+    gap: 5px;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+/* Responsive Productos */
+@media (max-width: 1200px) {
+    .seccionproductos .productocontainer { justify-content: space-around; }
+    .seccionproductos .productocontainer .producto { margin: 15px 10px; }
+}
+
+@media (max-width: 992px) {
+    .seccionproductos h1 { font-size: 1.8rem; }
+    .seccionproductos .productocontainer .producto { width: 30%; min-width: 220px; }
+}
+
+@media (max-width: 768px) {
+    .seccionproductos .productocontainer .producto { width: 45%; min-width: 200px; }
+    .seccionproductos .productocontainer { justify-content: space-between; }
+}
+
+@media (max-width: 576px) {
+    .seccionproductos { padding: 20px 10px; }
+    .seccionproductos h1 { font-size: 1.5rem; }
+    .seccionproductos .productocontainer .producto { width: 100%; min-width: unset; margin: 10px 0; }
+    .seccionproductos .productocontainer .producto .producto-descripcion h3 { font-size: 13px; }
+}
+
+/*FOOTER*/
+footer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    background-color: rgb(6, 16, 122);
+}
+footer .info{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin: 20px;
+}
+footer .info h4{
+    font-size: 20px;
+    padding-bottom: 15px;
+    color: aliceblue;
+}
+footer .info a{
+    font-size: 15px;
+    text-decoration: none;
+    color: aliceblue;
+    margin-bottom: 6px;
+}
+footer .info p{
+    font-size: 15px;
+    padding: 5px;
+    color: aliceblue;
+}
+.info .redes a{
+    color: aliceblue;
+    font-size: 35px;
+}
+
+/*Responsive del footer*/
+@media (max-width: 1200px) {
+    footer { padding: 40px 60px; }
+    footer .info { padding-right: 20px; }
+}
+
+@media (max-width: 992px) {
+    footer { padding: 40px 20px; }
+    footer .info { width: 45%; margin-bottom: 25px; }
+}
+
+@media (max-width: 768px) {
+    footer .info { width: 48%; }
+}
+
+@media (max-width: 576px) {
+    footer { flex-direction: column; }
+    footer .info { width: 100%; margin-bottom: 30px; }
+}
